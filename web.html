@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="web.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="contanier">
+        <nav>
+            <div class="logo">
+                <h1>Trends</h1>
+            </div>
+            <ul>
+                <li>
+                    <a id="home" onclick="homes()">Home</a>
+                    <a id="about" onclick="abouts()">About</a>
+                    <a id="shop" onclick="shops()">Shops</a>
+                    <a id="blog" onclick="blogs()">Blog</a>
+                    <a id="contact" onclick="contacts()">Contact</a>
+                    <i class="fa-sharp fa-solid fa-cart-shopping"></i>
+                </li>
+            </ul>
+        </nav>
+        <!--mainpage-->
+        <div class="main">
+            <div class="mainText">
+                <h2>Trends...</h2>
+                <h1 class="top">Super Value Deals</h1>
+                <h1>On All Products</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iste</p>
+                <button>Explore</button>
+            </div>
+            <img src="src/m3.png" alt="">
+        </div>
+
+        <!-- cards -->
+        <div class="trend">
+            <div class="head">
+                <h1>Trends <span>Men's Wear</span></h1>
+            </div>
+            <div class="card">
+                <div class="crd">
+                    <img src="src/srt1.webp" alt="" onclick="show(this)">
+                    <div class="crdText">
+                        <h2>Cutton Trending Shirt's</h2>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-sharp fa-solid fa-star-half-stroke"></i><br>
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="crd">
+                    <img src="src/srt2.webp" alt="" onclick="show(this)">
+                    <div class="crdText">
+                        <h2>Cutton Trending Shirt's</h2>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-sharp fa-solid fa-star-half-stroke"></i><br>
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="crd">
+                    <img src="src/srt6.webp" alt="" onclick="show()">
+                    <div class="crdText">
+                        <h2>Cutton Trending Shirt's</h2>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-sharp fa-solid fa-star-half-stroke"></i><br>
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--woman cards-->
+
+        <div class="trend" id="trendSec">
+            <div class="head">
+                <h1>Trends <span>Women's Wear</span></h1>
+            </div>
+            <div class="card">
+                <div class="crd">
+                    <img src="src/wn4.webp" alt="" onclick="show(this)">
+                    <div class="crdText">
+                        <h2>Trending Girl Top's</h2>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-sharp fa-solid fa-star-half-stroke"></i><br>
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="crd">
+                    <img src="src/wn5.webp" alt="" onclick="show(this)">
+                    <div class="crdText">
+                        <h2>Trending Girl Top's</h2>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-sharp fa-solid fa-star-half-stroke"></i><br>
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="crd">
+                    <img src="src/wn6.webp" alt="" onclick="show(this)">
+                    <div class="crdText">
+                        <h2>Trending Girl Top's</h2>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-sharp fa-solid fa-star-half-stroke"></i><br>
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--About us-->
+        <div class="about">
+            <div class="aboutus">
+                <h1>#KnowUs</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+            </div>
+            <div class="me">
+                <img src="src/lap.png" alt="">
+                <div class="aboutText">
+                    <h1>Who We are ?</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo, temporibus aspernatur? A perspiciatis autem rerum molestiae doloremque quis, natus cumque optio voluptates reprehenderit placeat dolor officiis, maxime, quae maiores similique?
+                    Dolorem accusamus culpa debitis quis. Tempora consequuntur quas, rem possimus rerum incidunt voluptates? Autem, libero esse eaque corrupti minima iusto. Ratione, facilis? Est delectus doloribus sunt nisi aperiam. Cumque, ducimus.</p>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact -->
+
+        <div class="contact">
+            <div class="contactus">
+                <h1>#Let's connect</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+            </div>
+            <div class="contactMe">
+                <div class="contactText">
+                    <h1>Visit Our Office or Contact<br>Us Today</h1>
+                    <p>Address : Dablin Park, England, New York.</p>
+                    <p>Contact : kumarumesh@gmail.com</p>
+                    <p>Number : 9142905794</p>
+                </div>
+                <img src="src/map.PNG" alt="">
+            </div>
+
+            <div class="form">
+                <h1>Contact with Us. Fill Form</h1>
+                <input type="text" placeholder="Enter Name."/><br>
+                <input type="text" placeholder="Enter Email."/><br>
+                <input type="text" placeholder="Enter Password."/><br>
+                <input type="text" placeholder="Enter Message."/><br>
+                <button>Submit</button>
+            </div>
+        </div>
+
+        <!--Details cart-->
+
+        <div class="cart">
+            <img id="newImg" src="" alt="">
+            <div class="cartText">
+                <h1>Trends Offer : Trending Shop<br> Now</h1>
+                <h2>Special Price</h2>
+                <h2>$11</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <div class="btn">
+                <button>Buy Now</button>
+                <button onclick="addCart()">Add to Cart</button>
+                </div>
+                <button class="back">Back</button>
+            </div>
+        </div>
+
+        <!--Blog-->
+        <div class="trends">
+            <div class="head">
+                <h1>Trend<span>Men's Wear</span></h1>
+            </div>
+            <div class="card">
+                <div class="blog">
+                    <img src="src/tr1.webp" alt="">
+                    <div class="blogText">
+                        <h2>Trending Girl Cloths</h2>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repudiandae, laborum!</p>
+                        <a href="https://influencermarketinghub.com/best-fashion-blogs/">Read More</a>
+                    </div>
+                </div>
+
+                <div class="blog">
+                    <img src="src/tr3.webp" alt="">
+                    <div class="blogText">
+                        <h2>Trending Boys Cloths</h2>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repudiandae, laborum!</p>
+                        <a href="https://www.apetogentleman.com/">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Letter -->
+
+        <div class="letter">
+            <div class="letterText">
+                <h1>Sign Up for NewsLetter</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Assumenda corporis perspiciatis qui ab vel
+                    fugit.</p>
+            </div>
+            <div class="inp">
+                <input type="text" placeholder="Enter Email">
+                <button>Sign Up</button>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="footerText">
+                <h2>Trends</h2>
+                <p>Service</p>
+                <p>Customer</p>
+                <p>Satisfation</p>
+            </div>
+
+            <div class="footerText">
+                <h2>About US</h2>
+                <p>Adress:Lorem ipsum dolor sit amet, 
+                consectetur adipisicing elit. Rerum,
+                 repellendus?</p>
+                <p>Service</p>
+                <p>Customer</p>
+                <p>Satisfation</p>
+            </div>
+
+            <div class="footerText">
+                <h2>Content</h2>
+                <p>9142905794</p>
+                <p>Customer</p>
+                <p>Comming up..</p>
+                <p>New Arrival</p>
+            </div>
+
+            <div class="footerText">
+                <h2>Trending</h2>
+                <p>Service</p>
+                <p>Customer</p>
+                <p>Shops</p>
+            </div>
+        </div>
+    </div>
+    <script src="web.js"></script>
+</body>
+
+</html>
